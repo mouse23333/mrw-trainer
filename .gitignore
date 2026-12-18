@@ -1,0 +1,6 @@
+*.exe
+*.res
+*.obj
+*.pdb
+.zig-cache/
+.zig-cache-local/
