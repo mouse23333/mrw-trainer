@@ -1,5 +1,7 @@
 # 迷你机器人战争修改器 (MRW Trainer)
 
+本项目主要由AI构建。使用模型：Gemini 4 Hydrogen & Neon
+
 面向《迷你机器人战争》原版 (`MRW_CHS.exe`) 的纯单文件 Win32 C++17 修改器，零外部 DLL 依赖，开箱即用。
 
 ## 主要功能
